@@ -1,3 +1,12 @@
+# Who am I?
+
+## I'm Yann Chatila
+I'm a video game developer specializing in **Game Design and Programming**. 
+
+I started creating my own video games projects in **2021** alongside **Cinema and audiovisual studies** in Paris. I then embarked on a 3-year course in video games at ESMA, located in Rennes, France.
+
+My main skills are geared towards **Game Design** and **Programmation**, which I showcase in my [main portfolio](https://github.com/Doerys/Portfolio/blob/main/README.md). But I’m very curious and motivated to learn about a wide variety of subjects that can help me express my creativity in my projects. This is why I created this Portfolio, destined to focus on my **Storytelling and Worldbuilding Projects**.
+
 # Storytelling and Worlbuilding Projects
 
 ## Away from me
@@ -91,5 +100,5 @@ I was also able to reinforce my skills in **creating maps and photobashing using
 
 ---
 
-[Get back to the project page](../../MyProjects.md)  
-[Get back to the main page](../../../README.md)
+[Discover more projects on my Main Portfolio](https://github.com/Doerys/Portfolio/blob/main/README.md)  
+[Get back to the main page](README.md)
